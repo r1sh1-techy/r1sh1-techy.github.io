@@ -1,0 +1,3 @@
+[submodule "themes/beacon"]
+	path = themes/beacon
+	url = https://github.com/STARRY-S/hugo-theme-beacon.git

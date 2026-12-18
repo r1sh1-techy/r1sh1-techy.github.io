@@ -1,20 +1,136 @@
 baseURL = 'https://r1sh1-techy.github.io/'
 languageCode = 'en-us'
 title = 'Rishav Das'
-theme = "mana"
+theme = "beacon"
 publishDir = "docs"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
 
 [params]
-  description = "This is one of my first fun little projects and definitely learnt a lot from it | Posting Blogs about whatever gathers my Interest | Enjoy your Stay <3 |"
-  favicon = "/favicon/R.ico"
-  footerText = "Built with Hugo and Mana theme"  
-  
- 
-  heroTitleLine1 = "R1sh1" 
-  heroTitleLine2 = "not the best but its mine :D"    
+  description = "| Ships are Cool ( ᴗ̀ ̫ᴗ́ ) | Cybersec Enthusiast | Enjoy your Stay <3 |"
+  author = "Rishav Das"
+  mainSections = ["posts", "writeups", "blogs"]
+  favicon = "favicon.ico"
+  dateFormat = ":date_long"
+  postDateFormat = "2006-01-02"
+  showReadingTime = true
+  showWordCount = false
+  showDate = true
+  showLastmod = false
+  showSummary = true
+  showToc = true
+  showBreadcrumbs = true
+  showShareButtons = false
 
-[params.avatar]
-  [params.avatar.home]
-    assetPath = "images/hph1dark.png"
-  [params.avatar.about]
-    assetPath = "images/touka.png"
+[[params.social]]
+  name = "LinkedIn"
+  icon = "linkedin"
+  url = "https://www.linkedin.com/in/-r1sh1"
+
+[[params.social]]
+  name = "Twitter"
+  icon = "x"
+  url = "https://x.com/r1sh1_bh"
+
+[[params.social]]
+  name = "Gmail"
+  icon = "email"
+  url = "mailto:das2008r1sh1@gmail.com"
+
+[[params.social]]
+  name = "GitHub"
+  icon = "github"
+  url = "https://github.com/r1sh1-techy"
+
+[params.imageProcessing]
+  quality = 82
+  contentMaxWidth = 2560
+  galleryThumbnailWidth = 1200
+  lightboxMaxWidth = 0
+
+[params.profileMode]
+  enabled = true
+  # title intentionally unset: the hero image already contains "r1sh1"
+  subtitle = ".. Not the best site.. but it's mine >ᴗ<"
+  imageUrl = "images/hph1dark.png"
+  imageWidth = 600
+  imageHeight = 300
+
+  [[params.profileMode.buttons]]
+    name = "Writeups"
+    pageRef = "/writeups"
+
+  [[params.profileMode.buttons]]
+    name = "Blogs"
+    pageRef = "/blogs"
+
+  [[params.profileMode.buttons]]
+    name = "Photos"
+    pageRef = "/photos"
+
+  [[params.profileMode.buttons]]
+    name = "About"
+    pageRef = "/about"
+
+[params.sidebar]
+  enabled = true
+  position = "left"
+  showOnSingle = true
+  collapsibleOnSingle = false
+  showOnMobile = true
+  avatar = "images/avatar.png"
+  avatarSize = 128
+  author = "Rishav Das"
+  description = "Cybersec enthusiast. Ships are cool."
+  showStats = true
+  showTopTags = true
+  topTagsLimit = 8
+
+
+[params.footer]
+  since = 2026
+  owner = "Rishav Das"
+  showPoweredBy = "False"
+  footerText = "Coffee and Insomnia :3"
+  showClock = false
+
+[[menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 10
+
+[[menus.main]]
+  name = "Writeups"
+  pageRef = "/writeups"
+  weight = 20
+
+[[menus.main]]
+  name = "Blogs"
+  pageRef = "/blogs"
+  weight = 30
+
+[[menus.main]]
+  name = "Photos"
+  pageRef = "/photos"
+  weight = 40
+
+[[menus.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 50
+
+[markup.highlight]
+  noClasses = false
+
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false
+
+[imaging.meta]
+  sources = ["exif"]
+  fields = ["**", "! *GPS*"]
