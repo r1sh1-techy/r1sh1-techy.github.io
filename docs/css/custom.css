@@ -1,0 +1,26 @@
+/* Homepage hero: rectangular, larger, and phone-friendly (no circle crop). */
+.profile {
+  padding: 36px 0 20px;
+}
+
+.profile .profile-avatar {
+  display: block;
+  width: min(92vw, 600px);
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1774 / 887; /* native 2:1 ratio of hph1dark.png */
+  object-fit: cover;
+  border-radius: 12px; /* subtle rounded corners, not a circle/ellipse */
+  margin: 0 auto var(--space-md);
+}
+
+.profile .profile-avatar:hover {
+  transform: none;
+}
+
+@media (max-width: 640px) {
+  .profile .profile-avatar {
+    width: 100%;
+    border-radius: 8px;
+  }
+}

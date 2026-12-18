@@ -2,81 +2,81 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://r1sh1-techy.github.io/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
     <lastmod>2026-10-20T12:59:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/tags/ctf/</loc>
+    <loc>http://localhost:1313/tags/ctf/</loc>
     <lastmod>2026-10-20T12:59:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/categories/h7ctf-2026/</loc>
+    <loc>http://localhost:1313/categories/h7ctf-2026/</loc>
     <lastmod>2026-10-20T12:59:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/tags/h7ctf-2026/</loc>
+    <loc>http://localhost:1313/tags/h7ctf-2026/</loc>
     <lastmod>2026-10-20T12:59:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/writeups/h7ctf-2026/radio-silence/</loc>
+    <loc>http://localhost:1313/writeups/h7ctf-2026/radio-silence/</loc>
     <lastmod>2026-10-20T12:59:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/</loc>
+    <loc>http://localhost:1313/</loc>
     <lastmod>2026-10-20T12:59:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
     <lastmod>2026-10-20T12:59:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/tags/writeup/</loc>
+    <loc>http://localhost:1313/tags/writeup/</loc>
     <lastmod>2026-10-20T12:59:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/writeups/</loc>
+    <loc>http://localhost:1313/writeups/</loc>
     <lastmod>2026-10-20T12:59:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/writeups/h7ctf-2026/low-and-slow/</loc>
+    <loc>http://localhost:1313/writeups/h7ctf-2026/low-and-slow/</loc>
     <lastmod>2026-10-20T08:54:37&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/writeups/h7ctf-2026/ghost-in-the-timeline/</loc>
+    <loc>http://localhost:1313/writeups/h7ctf-2026/ghost-in-the-timeline/</loc>
     <lastmod>2026-10-20T07:49:09&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/categories/blog/</loc>
+    <loc>http://localhost:1313/categories/blog/</loc>
     <lastmod>2026-03-01T10:00:00&#43;08:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/blogs/</loc>
+    <loc>http://localhost:1313/blogs/</loc>
     <lastmod>2026-03-01T10:00:00&#43;08:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/blogs/hello-world/</loc>
+    <loc>http://localhost:1313/blogs/hello-world/</loc>
     <lastmod>2026-03-01T10:00:00&#43;08:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/tags/intro/</loc>
+    <loc>http://localhost:1313/tags/intro/</loc>
     <lastmod>2026-03-01T10:00:00&#43;08:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/tags/cybersec/</loc>
+    <loc>http://localhost:1313/tags/cybersec/</loc>
     <lastmod>2026-03-01T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/posts/hello-world/</loc>
+    <loc>http://localhost:1313/posts/hello-world/</loc>
     <lastmod>2026-03-01T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/posts/</loc>
+    <loc>http://localhost:1313/posts/</loc>
     <lastmod>2026-03-01T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/about/</loc>
+    <loc>http://localhost:1313/about/</loc>
   </url>
   <url>
-    <loc>https://r1sh1-techy.github.io/photos/</loc>
+    <loc>http://localhost:1313/photos/</loc>
   </url>
 </urlset>
