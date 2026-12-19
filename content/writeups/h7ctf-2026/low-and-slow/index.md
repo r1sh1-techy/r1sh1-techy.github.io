@@ -1,7 +1,7 @@
 ---
 title: "Low and Slow"
 date: "2026-10-20T08:54:37Z"
-description: 
+description: "this one is pretty straightforward"
 tags: ["ctf", "writeup", "h7ctf-2026"]
 categories: ["h7ctf-2026"]
 source: "https://github.com/r1sh1-techy/CTF-Writeups/blob/main/H7CTF%202026%20/Low%20and%20Slow/README.md"

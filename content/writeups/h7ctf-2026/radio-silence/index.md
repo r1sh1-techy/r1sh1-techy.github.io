@@ -1,7 +1,7 @@
 ---
 title: "Radio Silence"
 date: "2026-10-20T12:59:00Z"
-description: 
+description: "this one was damn hard ngl and its 4:30 am rn :3"
 tags: ["ctf", "writeup", "h7ctf-2026"]
 categories: ["h7ctf-2026"]
 source: "https://github.com/r1sh1-techy/CTF-Writeups/blob/main/H7CTF%202026%20/Radio%20Silence%20/README.md"
