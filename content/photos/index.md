@@ -4,4 +4,4 @@ description = "A small photo gallery."
 type = "gallery"
 +++
 
-A few shots I like. Click any image to view it full-screen.
+A few shots I like and captures from my daily life .Click any image to view it full-screen.

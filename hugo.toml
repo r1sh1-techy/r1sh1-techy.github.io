@@ -13,7 +13,7 @@ enableRobotsTXT = true
   category = "categories"
 
 [params]
-  description = "| Ships are Cool ( ᴗ̀ ̫ᴗ́ ) | Cybersec Enthusiast | Enjoy your Stay <3 |"
+  description = " just a site ?"
   author = "Rishav Das"
   mainSections = ["posts", "writeups", "blogs"]
   favicon = "favicon.ico"
@@ -87,7 +87,7 @@ enableRobotsTXT = true
   avatar = "images/avatar.png"
   avatarSize = 128
   author = "Rishav Das"
-  description = "Cybersec enthusiast. Ships are cool."
+  description = "Cyber Sec enthusiast | Ships are <3 | („Ò﹏ Ó„) "
   showStats = true
   showTopTags = true
   topTagsLimit = 8
