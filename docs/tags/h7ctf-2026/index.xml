@@ -2,31 +2,31 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>H7ctf-2026 on Rishav Das</title>
-    <link>http://localhost:1313/tags/h7ctf-2026/</link>
+    <link>https://r1sh1-techy.github.io/tags/h7ctf-2026/</link>
     <description>Recent content in H7ctf-2026 on Rishav Das</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 20 Oct 2026 12:59:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/h7ctf-2026/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://r1sh1-techy.github.io/tags/h7ctf-2026/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Radio Silence</title>
-      <link>http://localhost:1313/writeups/h7ctf-2026/radio-silence/</link>
+      <link>https://r1sh1-techy.github.io/writeups/h7ctf-2026/radio-silence/</link>
       <pubDate>Tue, 20 Oct 2026 12:59:00 +0000</pubDate>
-      <guid>http://localhost:1313/writeups/h7ctf-2026/radio-silence/</guid>
+      <guid>https://r1sh1-techy.github.io/writeups/h7ctf-2026/radio-silence/</guid>
       <description>&lt;blockquote&gt;&#xA;&lt;p&gt;this one was damn hard ngl and its 4:30 am rn :3&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h3 id=&#34;inspectrum&#34;&gt;Inspectrum&lt;/h3&gt;&#xA;&lt;figure class=&#34;post-figure&#34;&gt;&lt;img class=&#34;zoomable&#34; src=&#34;https://raw.githubusercontent.com/r1sh1-techy/CTF-Writeups/3763cc0371213f148f96812e37da97b20a5abbb7/H7CTF%202026%20/Radio%20Silence/inspectrum.png&#34; alt=&#34;inspectrum&#34; data-full=&#34;https://raw.githubusercontent.com/r1sh1-techy/CTF-Writeups/3763cc0371213f148f96812e37da97b20a5abbb7/H7CTF%202026%20/Radio%20Silence/inspectrum.png&#34;&#xA;    loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&lt;/figure&gt;&lt;p&gt;I opened the &lt;code&gt;.cf32&lt;/code&gt; file in Inspectrum and set the sample rate to 1MHz as given.&lt;/p&gt;&#xA;&lt;p&gt;By examining the signal&amp;rsquo;s spectrum and frequency transitions, I identified two distinct frequency levels.&#xA;This suggested that the transmission used Frequency-Shift Keying , where information is represented by switching between two frequencies.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;googled this ^ btw &lt;em&gt;hehe&lt;/em&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h3 id=&#34;decoding-with-cyberchef&#34;&gt;Decoding with Cyberchef&lt;/h3&gt;&#xA;&lt;p&gt;I used the terminal to inspect the recording and work with the signal data.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Low and Slow</title>
-      <link>http://localhost:1313/writeups/h7ctf-2026/low-and-slow/</link>
+      <link>https://r1sh1-techy.github.io/writeups/h7ctf-2026/low-and-slow/</link>
       <pubDate>Tue, 20 Oct 2026 08:54:37 +0000</pubDate>
-      <guid>http://localhost:1313/writeups/h7ctf-2026/low-and-slow/</guid>
+      <guid>https://r1sh1-techy.github.io/writeups/h7ctf-2026/low-and-slow/</guid>
       <description>&lt;blockquote&gt;&#xA;&lt;p&gt;this one is pretty straightforward&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h3 id=&#34;wireshark&#34;&gt;Wireshark&lt;/h3&gt;&#xA;&lt;figure class=&#34;post-figure&#34;&gt;&lt;img class=&#34;zoomable&#34; src=&#34;https://raw.githubusercontent.com/r1sh1-techy/CTF-Writeups/ed56981c12551ce4219191bee2158594fa64515a/H7CTF%202026%20/Low%20and%20Slow/wireshark.png&#34; alt=&#34;wireshark&#34; data-full=&#34;https://raw.githubusercontent.com/r1sh1-techy/CTF-Writeups/ed56981c12551ce4219191bee2158594fa64515a/H7CTF%202026%20/Low%20and%20Slow/wireshark.png&#34;&#xA;    loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&lt;/figure&gt;&lt;p&gt;I opened &lt;code&gt;capture.pcap&lt;/code&gt; in Wireshark to inspect the captured traffic.&lt;/p&gt;&#xA;&lt;p&gt;The capture contained HTTP requests, DNS queries, and TCP connections. Rather than focusing only on HTTP traffic, I decided to inspect the DNS queries for unusual hostnames.&lt;/p&gt;&#xA;&lt;p&gt;In Wireshark, I used the display filter:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;dns&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;To show only DNS queries rather than responses, I used:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;dns.flags.response == 0&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Most queried domains appeared routine. However, three unique hostnames stood out because they shared an unusual suffix:&lt;/p&gt;</description>
     </item>
     <item>
       <title>Ghost in the Timeline</title>
-      <link>http://localhost:1313/writeups/h7ctf-2026/ghost-in-the-timeline/</link>
+      <link>https://r1sh1-techy.github.io/writeups/h7ctf-2026/ghost-in-the-timeline/</link>
       <pubDate>Tue, 20 Oct 2026 07:49:09 +0000</pubDate>
-      <guid>http://localhost:1313/writeups/h7ctf-2026/ghost-in-the-timeline/</guid>
+      <guid>https://r1sh1-techy.github.io/writeups/h7ctf-2026/ghost-in-the-timeline/</guid>
       <description>&lt;h3 id=&#34;procedure&#34;&gt;Procedure&lt;/h3&gt;&#xA;&lt;figure class=&#34;post-figure&#34;&gt;&lt;img class=&#34;zoomable&#34; src=&#34;https://raw.githubusercontent.com/r1sh1-techy/CTF-Writeups/242efebdebb1fd14d5fadbca2976b28bcd4aa247/H7CTF%202026%20/Ghost%20in%20the%20Timeline/terminal.png&#34; alt=&#34;terminal&#34; data-full=&#34;https://raw.githubusercontent.com/r1sh1-techy/CTF-Writeups/242efebdebb1fd14d5fadbca2976b28bcd4aa247/H7CTF%202026%20/Ghost%20in%20the%20Timeline/terminal.png&#34;&#xA;    loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&lt;/figure&gt;&lt;p&gt;I started by checking the file type:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;file case_disk.img&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;The output identified an ext4 filesystem. This indicated that the image contained a Linux filesystem and could potentially be examined using filesystem-forensics tools.&lt;/p&gt;&#xA;&lt;p&gt;Next, I searched for readable strings:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;strings -a case_disk.img | less&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Among the interesting entries were:&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;q3_designs.zip&#xA;&#xA;notes.txt&#xA;&#xA;roadmap.pdf&#xA;&#xA;auth.log&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;The ZIP archive was particularly interesting because archives can contain additional files or information that is not immediately visible during a basic inspection.&#xA;I searched the raw image for the ZIP local-file signature:&lt;/p&gt;</description>
     </item>
   </channel>

@@ -2,24 +2,24 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Intro on Rishav Das</title>
-    <link>http://localhost:1313/tags/intro/</link>
+    <link>https://r1sh1-techy.github.io/tags/intro/</link>
     <description>Recent content in Intro on Rishav Das</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sun, 01 Mar 2026 10:00:00 +0800</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/intro/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://r1sh1-techy.github.io/tags/intro/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hello, world</title>
-      <link>http://localhost:1313/blogs/hello-world/</link>
+      <link>https://r1sh1-techy.github.io/blogs/hello-world/</link>
       <pubDate>Sun, 01 Mar 2026 10:00:00 +0800</pubDate>
-      <guid>http://localhost:1313/blogs/hello-world/</guid>
+      <guid>https://r1sh1-techy.github.io/blogs/hello-world/</guid>
       <description>&lt;p&gt;Welcome to my corner of the web.&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;ll be posting writeups, notes, and whatever catches my interest. Stay tuned.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Hello, world</title>
-      <link>http://localhost:1313/posts/hello-world/</link>
+      <link>https://r1sh1-techy.github.io/posts/hello-world/</link>
       <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/hello-world/</guid>
+      <guid>https://r1sh1-techy.github.io/posts/hello-world/</guid>
       <description>&lt;p&gt;Welcome to my corner of the web.&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;ll be posting writeups, notes, and whatever catches my interest. Stay tuned.&lt;/p&gt;</description>
     </item>
   </channel>
