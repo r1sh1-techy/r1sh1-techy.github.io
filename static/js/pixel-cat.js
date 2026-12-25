@@ -13,71 +13,65 @@
     <g class="pc-sprite">
       <!-- ears -->
       <rect x="2" y="1" width="2" height="1" fill="currentColor"/>
-      <rect x="1" y="2" width="1" height="1" fill="currentColor"/>
-      <rect x="4" y="2" width="1" height="1" fill="currentColor"/>
-      <rect x="2" y="2" width="2" height="1" fill="var(--pc-pink)" class="pc-ear"/>
-      <rect x="12" y="1" width="2" height="1" fill="currentColor"/>
-      <rect x="11" y="2" width="1" height="1" fill="currentColor"/>
-      <rect x="14" y="2" width="1" height="1" fill="currentColor"/>
-      <rect x="12" y="2" width="2" height="1" fill="var(--pc-pink)" class="pc-ear"/>
+      <rect x="1" y="2" width="1" height="2" fill="currentColor"/>
+      <rect x="4" y="2" width="1" height="2" fill="currentColor"/>
+      <rect x="2" y="2" width="2" height="2" fill="var(--pc-pink)"/>
+      <rect x="10" y="1" width="2" height="1" fill="currentColor"/>
+      <rect x="9" y="2" width="1" height="2" fill="currentColor"/>
+      <rect x="12" y="2" width="1" height="2" fill="currentColor"/>
+      <rect x="10" y="2" width="2" height="2" fill="var(--pc-pink)"/>
 
       <!-- head -->
-      <rect x="1" y="3" width="14" height="1" fill="currentColor"/>
-      <rect x="0" y="4" width="16" height="5" fill="currentColor"/>
-      <rect x="1" y="9" width="14" height="1" fill="currentColor"/>
-
-      <!-- cheeks -->
-      <rect class="pc-cheek pc-cheek-l" x="2" y="7" width="2" height="1" fill="var(--pc-pink)"/>
-      <rect class="pc-cheek pc-cheek-r" x="12" y="7" width="2" height="1" fill="var(--pc-pink)"/>
+      <rect x="1" y="4" width="12" height="1" fill="currentColor"/>
+      <rect x="0" y="5" width="14" height="4" fill="currentColor"/>
+      <rect x="1" y="9" width="12" height="1" fill="currentColor"/>
 
       <!-- eyes open -->
       <g class="pc-eyes pc-eyes-open">
-        <rect x="3" y="5" width="2" height="2" fill="var(--pc-bg)"/>
-        <rect x="11" y="5" width="2" height="2" fill="var(--pc-bg)"/>
-        <rect class="pc-pupil pc-pupil-l" x="4" y="6" width="1" height="1" fill="currentColor"/>
-        <rect class="pc-pupil pc-pupil-r" x="12" y="6" width="1" height="1" fill="currentColor"/>
+        <rect x="3" y="6" width="2" height="2" fill="var(--pc-bg)"/>
+        <rect x="9" y="6" width="2" height="2" fill="var(--pc-bg)"/>
+        <rect class="pc-pupil pc-pupil-l" x="4" y="7" width="1" height="1" fill="currentColor"/>
+        <rect class="pc-pupil pc-pupil-r" x="10" y="7" width="1" height="1" fill="currentColor"/>
       </g>
-      <!-- eyes happy (hidden until happy) -->
+      <!-- eyes happy -->
       <g class="pc-eyes pc-eyes-happy">
-        <rect x="3" y="6" width="1" height="1" fill="var(--pc-bg)"/>
-        <rect x="4" y="5" width="1" height="1" fill="var(--pc-bg)"/>
-        <rect x="5" y="6" width="1" height="1" fill="var(--pc-bg)"/>
-        <rect x="10" y="6" width="1" height="1" fill="var(--pc-bg)"/>
-        <rect x="11" y="5" width="1" height="1" fill="var(--pc-bg)"/>
-        <rect x="12" y="6" width="1" height="1" fill="var(--pc-bg)"/>
+        <rect x="3" y="7" width="1" height="1" fill="var(--pc-bg)"/>
+        <rect x="4" y="6" width="1" height="1" fill="var(--pc-bg)"/>
+        <rect x="5" y="7" width="1" height="1" fill="var(--pc-bg)"/>
+        <rect x="8" y="7" width="1" height="1" fill="var(--pc-bg)"/>
+        <rect x="9" y="6" width="1" height="1" fill="var(--pc-bg)"/>
+        <rect x="10" y="7" width="1" height="1" fill="var(--pc-bg)"/>
       </g>
       <!-- eyes sleepy -->
       <g class="pc-eyes pc-eyes-sleepy">
-        <rect x="3" y="6" width="3" height="1" fill="var(--pc-bg)"/>
-        <rect x="10" y="6" width="3" height="1" fill="var(--pc-bg)"/>
+        <rect x="3" y="7" width="2" height="1" fill="var(--pc-bg)"/>
+        <rect x="9" y="7" width="2" height="1" fill="var(--pc-bg)"/>
       </g>
 
-      <!-- nose/mouth -->
-      <rect x="7" y="6" width="2" height="1" fill="var(--pc-pink)"/>
+      <!-- nose + mouth (simple, no pink) -->
       <rect x="6" y="7" width="1" height="1" fill="var(--pc-bg)"/>
-      <rect x="8" y="7" width="1" height="1" fill="var(--pc-bg)"/>
-      <rect x="7" y="8" width="2" height="1" fill="var(--pc-bg)" opacity="0.55"/>
+      <rect x="5" y="8" width="1" height="1" fill="var(--pc-bg)"/>
+      <rect x="7" y="8" width="1" height="1" fill="var(--pc-bg)"/>
 
       <!-- whiskers -->
-      <rect x="0" y="6" width="2" height="1" fill="var(--pc-bg)" opacity="0.75"/>
-      <rect x="0" y="8" width="2" height="1" fill="var(--pc-bg)" opacity="0.75"/>
-      <rect x="14" y="6" width="2" height="1" fill="var(--pc-bg)" opacity="0.75"/>
-      <rect x="14" y="8" width="2" height="1" fill="var(--pc-bg)" opacity="0.75"/>
+      <rect x="0" y="7" width="2" height="1" fill="var(--pc-bg)" opacity="0.7"/>
+      <rect x="12" y="7" width="2" height="1" fill="var(--pc-bg)" opacity="0.7"/>
 
       <!-- body -->
-      <rect x="2" y="10" width="11" height="3" fill="currentColor"/>
-      <rect x="4" y="10" width="5" height="2" fill="var(--pc-bg)" opacity="0.14"/>
+      <rect x="2" y="10" width="10" height="3" fill="currentColor"/>
+      <rect x="4" y="10" width="6" height="2" fill="var(--pc-bg)" opacity="0.12"/>
       <!-- paws -->
       <rect x="3" y="13" width="2" height="1" fill="currentColor"/>
       <rect x="5" y="13" width="1" height="1" fill="var(--pc-bg)"/>
-      <rect x="9" y="13" width="1" height="1" fill="var(--pc-bg)"/>
-      <rect x="10" y="13" width="2" height="1" fill="currentColor"/>
+      <rect x="8" y="13" width="1" height="1" fill="var(--pc-bg)"/>
+      <rect x="9" y="13" width="2" height="1" fill="currentColor"/>
 
       <!-- tail -->
       <g class="pc-tail">
+        <rect x="12" y="11" width="1" height="1" fill="currentColor"/>
         <rect x="13" y="10" width="1" height="1" fill="currentColor"/>
         <rect x="14" y="9" width="1" height="1" fill="currentColor"/>
-        <rect x="15" y="8" width="1" height="2" fill="currentColor"/>
+        <rect x="14" y="8" width="1" height="1" fill="currentColor"/>
       </g>
     </g>
   </svg>`;
@@ -113,7 +107,7 @@
     #pixel-cat .pc-bubble:empty{ display:none; }
     #pixel-cat .pc-heart{
       position:absolute; left:50%; top:6px; transform:translateX(-50%) translateY(0) scale(1);
-      color:var(--pc-pink); font:700 16px/1 monospace; opacity:0; pointer-events:none;
+      color:currentColor; font:700 16px/1 monospace; opacity:0; pointer-events:none;
     }
     #pixel-cat.love .pc-heart{ animation:pc-heart .8s ease forwards; }
     @keyframes pc-heart{
@@ -133,7 +127,7 @@
     /* reactions */
     #pixel-cat.hop{ animation:pc-hop .35s steps(2,end); }
     @keyframes pc-hop{ 0%,100%{transform:translateY(0)} 40%{transform:translateY(-16px)} 60%{transform:translateY(-12px)} }
-    #pixel-cat.wiggle .pc-tail{ animation:pc-tail .14s steps(2,end) 4; transform-box: fill-box; transform-origin:13px 10px; }
+    #pixel-cat.wiggle .pc-tail{ animation:pc-tail .14s steps(2,end) 4; transform-box: fill-box; transform-origin:12px 11px; }
     @keyframes pc-tail{ 0%,100%{transform:rotate(0deg)} 50%{transform:rotate(-35deg)} }
     #pixel-cat.squish .pc-svg{ animation:pc-squish .35s steps(3,end); transform-origin:bottom center; }
     @keyframes pc-squish{ 0%,100%{transform:scale(1,1)} 35%{transform:scale(1.18,.82)} 65%{transform:scale(.94,1.06)} }
